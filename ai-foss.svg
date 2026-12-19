@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="264" height="86" viewBox="0 0 264 86" role="img" aria-label="AI ACCELERATED FOSS MAINTENANCE — LOVE IT OR SHOVE IT">
+  <title>AI ACCELERATED FOSS MAINTENANCE — LOVE IT OR SHOVE IT</title>
+  <defs>
+    <!-- Weathered gunmetal steel plate gradient -->
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#262421"/>
+      <stop offset="45%" stop-color="#1b1a18"/>
+      <stop offset="100%" stop-color="#141210"/>
+    </linearGradient>
+
+    <!-- Rust / oxidation patches -->
+    <radialGradient id="rust1" cx="12%" cy="82%" r="35%">
+      <stop offset="0%" stop-color="#8c3b14" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#5c240c" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5c240c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rust2" cx="88%" cy="22%" r="30%">
+      <stop offset="0%" stop-color="#7a3110" stop-opacity="0.38"/>
+      <stop offset="70%" stop-color="#4a1d0a" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4a1d0a" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Industrial hazard stripe pattern -->
+    <pattern id="hazard" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="7" height="14" fill="#e5a000"/>
+      <rect x="7" width="7" height="14" fill="#181614"/>
+    </pattern>
+
+    <!-- Gritty SVG fractal noise texture -->
+    <filter id="grunge-noise" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="7" result="noise"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9  0 0 0 0 0.82  0 0 0 0 0.68  0 0 0 0.14 0" in="noise" result="coloredNoise"/>
+      <feComposite operator="in" in="coloredNoise" in2="SourceGraphic"/>
+    </filter>
+
+    <!-- Subtle distressed edge displacement for scratches -->
+    <filter id="grunge-text" x="-5%" y="-10%" width="110%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.4" numOctaves="2" seed="11" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+
+    <!-- Beveled heavy plate clip -->
+    <clipPath id="plate-clip">
+      <polygon points="8,1.5 256,1.5 262.5,8 262.5,78 256,84.5 8,84.5 1.5,78 1.5,8"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#plate-clip)">
+    <!-- Base dark steel -->
+    <rect width="264" height="86" fill="url(#steel)"/>
+    <rect width="264" height="86" fill="url(#rust1)"/>
+    <rect width="264" height="86" fill="url(#rust2)"/>
+
+    <!-- Top caution hazard bar -->
+    <rect x="0" y="0" width="264" height="11" fill="url(#hazard)" opacity="0.9"/>
+    <rect x="0" y="10.5" width="264" height="1.5" fill="#0d0c0b"/>
+
+    <!-- Bottom footer riveted plate -->
+    <rect x="0" y="65" width="264" height="21" fill="#12110f"/>
+    <line x1="0" y1="65" x2="264" y2="65" stroke="#474139" stroke-width="1"/>
+    <line x1="0" y1="66" x2="264" y2="66" stroke="#090807" stroke-width="1"/>
+
+    <!-- Faint industrial gear watermark in background -->
+    <g transform="translate(226, 39)" opacity="0.11" fill="#e5a000">
+      <circle cx="0" cy="0" r="14" fill="none" stroke="#e5a000" stroke-width="5" stroke-dasharray="5.5 3.3"/>
+      <circle cx="0" cy="0" r="7.5" fill="none" stroke="#e5a000" stroke-width="2.5"/>
+    </g>
+
+    <!-- Scratches & distressed steel scuffs -->
+    <g stroke="#d8cdb8" stroke-opacity="0.14" stroke-width="0.8" fill="none">
+      <path d="M18,16 L44,23"/>
+      <path d="M198,13 L236,24"/>
+      <path d="M72,58 L112,62"/>
+      <path d="M150,15 L168,18"/>
+      <path d="M210,55 L248,61"/>
+    </g>
+    <g stroke="#080706" stroke-opacity="0.45" stroke-width="1.1" fill="none">
+      <path d="M30,4 L36,11"/>
+      <path d="M118,2 L123,11"/>
+      <path d="M204,3 L208,11"/>
+      <path d="M14,68 L28,74"/>
+      <path d="M234,69 L250,76"/>
+    </g>
+
+    <!-- Noise grit overlay -->
+    <rect width="264" height="86" fill="#ffffff" filter="url(#grunge-noise)"/>
+  </g>
+
+  <!-- Heavy beveled steel outer frame -->
+  <polygon points="8,1.5 256,1.5 262.5,8 262.5,78 256,84.5 8,84.5 1.5,78 1.5,8" fill="none" stroke="#635b50" stroke-width="1.8"/>
+  <polygon points="9,3 255,3 261,9 261,77 255,83 9,83 3,77 3,9" fill="none" stroke="#0b0a09" stroke-width="1"/>
+
+  <!-- Four corner industrial slotted rivets -->
+  <g>
+    <!-- Top-left -->
+    <circle cx="11" cy="18" r="2.8" fill="#3a352f" stroke="#111" stroke-width="0.9"/>
+    <line x1="9.3" y1="16.5" x2="12.7" y2="19.5" stroke="#111" stroke-width="0.9"/>
+    <!-- Top-right -->
+    <circle cx="253" cy="18" r="2.8" fill="#3a352f" stroke="#111" stroke-width="0.9"/>
+    <line x1="251.5" y1="19.5" x2="254.5" y2="16.5" stroke="#111" stroke-width="0.9"/>
+    <!-- Bottom-left -->
+    <circle cx="11" cy="75" r="2.8" fill="#3a352f" stroke="#111" stroke-width="0.9"/>
+    <line x1="9.2" y1="75.8" x2="12.8" y2="74.2" stroke="#111" stroke-width="0.9"/>
+    <!-- Bottom-right -->
+    <circle cx="253" cy="75" r="2.8" fill="#3a352f" stroke="#111" stroke-width="0.9"/>
+    <line x1="251.5" y1="73.5" x2="254.5" y2="76.5" stroke="#111" stroke-width="0.9"/>
+  </g>
+
+  <!-- Left industrial bolt/gear icon -->
+  <g transform="translate(26, 20)" filter="url(#grunge-text)">
+    <polygon points="10,1 18,5.5 18,14.5 10,19 2,14.5 2,5.5" fill="#e5a000" fill-opacity="0.16" stroke="#e5a000" stroke-width="1.6"/>
+    <!-- Lightning bolt inside hex nut -->
+    <polygon points="11.2,4.2 6.8,10.8 10.2,10.8 8.8,15.8 13.4,9.2 10.0,9.2" fill="#f0ad00"/>
+  </g>
+
+  <!-- Main industrial stamped text -->
+  <g filter="url(#grunge-text)">
+    <text x="146" y="34.5" text-anchor="middle" font-family="'Impact','Arial Black','DejaVu Sans',sans-serif" font-size="16" font-weight="900" letter-spacing="1.8" fill="#090807" transform="translate(1,1.2)">AI ACCELERATED</text>
+    <text x="146" y="34.5" text-anchor="middle" font-family="'Impact','Arial Black','DejaVu Sans',sans-serif" font-size="16" font-weight="900" letter-spacing="1.8" fill="#ede6d6">AI ACCELERATED</text>
+
+    <text x="132" y="54" text-anchor="middle" font-family="'Impact','Arial Black','DejaVu Sans',sans-serif" font-size="16.5" font-weight="900" letter-spacing="1.4" fill="#090807" transform="translate(1,1.2)">FOSS MAINTENANCE</text>
+    <text x="132" y="54" text-anchor="middle" font-family="'Impact','Arial Black','DejaVu Sans',sans-serif" font-size="16.5" font-weight="900" letter-spacing="1.4" fill="#f2a900">FOSS MAINTENANCE</text>
+  </g>
+
+  <!-- Footer stamped plate text -->
+  <g filter="url(#grunge-text)">
+    <text x="132" y="78" text-anchor="middle" font-family="'DejaVu Sans Mono',Consolas,monospace" font-size="9.5" font-weight="700" letter-spacing="2.4" fill="#d97236">LOVE IT OR SHOVE IT</text>
+  </g>
+</svg>
